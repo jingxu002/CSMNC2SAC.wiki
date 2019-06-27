@@ -1,2 +1,3 @@
-Welcome to the CSMNC2SAC wiki!
-用来将中国强地震动台网中心数据转换为SAC程序文件的python程序
+Welcome to SMNC2SAC wiki!
+
+将中国强地震动台网中心数据转换为SAC程序文件的python程序
